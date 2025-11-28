@@ -285,9 +285,9 @@ export default function Home() {
       </section>
       <Divider />
       <Divider />
-      <section className="w-full justify-center items-center py-16">
+      <section className="w-full justify-center items-center flex py-16">
         <div>
-          <span className="text-base text-white font-normal">
+          <span className="text-sm text-white font-normal">
             © {new Date().getFullYear()} My Company. All rights reserved.
           </span>
         </div>
