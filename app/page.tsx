@@ -1,65 +1,313 @@
 import Image from "next/image";
+const Divider = () => <div className="h-16" />;
+
+const options = [
+  { label: "Air Transportation", year: "/airtransport.png" },
+  { label: "Heavy Transportation", year: "/heavytransport.png" },
+  { label: "Road Transport", year: "/roadtransport.png" },
+  { label: "Intermodal Transportation", year: "/intermmodaltransport.png" },
+  { label: "Door-to-Door Air Cargo", year: "/doortodooraircargo.png" },
+  { label: "Project Transportation", year: "/projecttransportation.png" },
+  { label: "Full Transportation", year: "/fulltransport.png" },
+];
 
 export default function Home() {
   return (
-    <div className="flex min-h-screen items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex min-h-screen w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
+    <main className="bg-[#000230] flex-1 flex flex-col w-screen text-black md:px-10 md:py-10 px-5 py-8">
+      <section className="h-[90vh] bg-white w-full overflow-hidden relative rounded-[40px] md:px-14 md:pt-5 md:pb-16 pb-8 px-3 pt-6">
         <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
+          src="/logo.png"
+          alt="Decorative Top Left"
+          fill
+          className="object-cover z-0"
         />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the page.tsx file.
-          </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
-          </p>
+        <div className="absolute top-0 left-0 right-0 bottom-0 bg-black opacity-60" />
+        <div className="border-2 w-full h-full flex flex-col justify-between z-10">
+          <div className="md:py-4 md:px-6 py-2 px-3 rounded-full flex bg-[#498cf0ab] z-10 justify-between items-center">
+            <div className="">
+              <p className=" font-bold text-white text-xl z-10">Replace</p>
+            </div>
+            <div className="md:flex hidden justify-between items-center gap-4">
+              {["Home", "About", "Services", "Contact"].map((item) => (
+                <p
+                  key={item}
+                  className="text-white hover:text-black font-normal text-lg hover:underline cursor-pointer">
+                  {item}
+                </p>
+              ))}
+            </div>
+          </div>
+          <div className="z-10">
+            <div className="text-white font-bold md:text-[80px] text-4xl md:leading-[86px]">
+              Seamless
+              <br /> <span className="text-[#498df0]">Friegth</span>, on time
+              <br /> eveytime
+            </div>
+            <div className="">
+              <button className="mt-6 w-full md:w-1/4 bg-[#498df0] text-white px-16 py-5 rounded-full font-semibold hover:bg-gray-800">
+                Get Started
+              </button>
+            </div>
+          </div>
         </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={16}
-            />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
+      </section>
+      <Divider />
+      <section className="w-full overflow-hidden gap-10 flex flex-col relative rounded-[40px] md:px-14 md:pt-5 md:pb-16 pb-8 px-1 pt-6">
+        <div className="flex justify-between">
+          <div className="text-white font-bold md:text-5xl text-2xl md:leading-[60px]">
+            <div className="text-sm mb-4 text-[#498df0]">ABOUT US</div>
+            Trusted Logistics
+            <br /> <span className="text-[#498df0]">Partner</span>, Across the
+            <br /> Globe
+          </div>
+          <div className=" flex-col justify-end hidden md:flex">
+            <button className="w-full md:w-2/2 bg-[#498df0] text-white px-10 py-3 rounded-full font-semibold hover:bg-gray-800">
+              Get Started
+            </button>
+          </div>
         </div>
-      </main>
-    </div>
+        <div className="relative h-[80vh] md:h-[65vh]  overflow-hidden rounded-[40px]">
+          <Image
+            src="/aboutus.png"
+            alt="Decorative Top Left"
+            fill
+            className="object-cover z-0"
+          />
+        </div>
+        <div className="">
+          <button className="w-full md:hidden bg-[#498df0] text-white px-10 py-3 rounded-full font-semibold hover:bg-gray-800">
+            Get Started
+          </button>
+        </div>
+      </section>
+      <Divider />
+      <section className="w-full overflow-hidden gap-10 flex flex-col relative rounded-[40px] md:px-14 md:pt-5 md:pb-16 pb-8 px-1 pt-6">
+        <div className="flex justify-between">
+          <div className="text-white font-bold md:text-5xl text-2xl md:leading-[60px]">
+            <div className="text-sm mb-4 text-[#498df0] uppercase">
+              Our Services
+            </div>
+            Services we
+            <br /> <span className="text-[#498df0]">render</span>
+          </div>
+          <div className=" flex-col justify-end hidden md:flex">
+            <button className="w-full md:w-2/2 bg-[#498df0] text-white px-10 py-3 rounded-full font-normal hover:bg-gray-800">
+              Request a Service
+            </button>
+          </div>
+        </div>
+        <div className=" w-full flex md:flex-row flex-col flex-wrap gap-5 justify-center items-center">
+          {options.map((item) => (
+            <div key={item.label} className=" bg-black md:w-[476px] w-full">
+              <ServiceCard
+                image={item.year}
+                text={item.label}
+                key={item.label}
+              />
+            </div>
+          ))}
+        </div>
+
+        <div className="">
+          <button className="w-full md:hidden bg-[#498df0] text-white px-10 py-3 rounded-full font-normal hover:bg-gray-800">
+            Request a Service
+          </button>
+        </div>
+      </section>
+      <Divider />
+      <section className="w-full overflow-hidden gap-10 flex flex-col relative rounded-[40px] md:px-14 md:pt-5 md:pb-16 pb-8 px-1 pt-6">
+        <div className="flex justify-between">
+          <div className="text-white font-bold md:text-5xl text-2xl md:leading-[60px]">
+            <div className="text-sm mb-4 text-[#498df0] uppercase">
+              Why Us ?
+            </div>
+            Why
+            <span className="text-[#498df0]"> Micromegas</span> is the <br />
+            place for <span className="text-[#498df0]">You</span>
+          </div>
+          <div className=" flex-col justify-end hidden md:flex">
+            <button className="w-full md:w-2/2 bg-[#498df0] text-white px-10 py-3 rounded-full font-normal hover:bg-gray-800">
+              Explore a Service
+            </button>
+          </div>
+        </div>
+        <div className=" w-full md:px-20 px-2 flex md:flex-row flex-col flex-wrap gap-5 justify-center items-center">
+          <div className="w-full flex md:flex-row flex-col gap-6 justify-between">
+            <div className="flex-1 gap-6 flex flex-col">
+              <div className="p-5 md:p-10 flex-1 backdrop-blur-md rounded-[20px] bg-[#498df0]/10 border border-[#498df0]/30 shadow-2xl shadow-[#498df0]/20 overflow-hidden flex flex-col gap-6">
+                <div className="md:w-16 md:h-16 w-10 h-10 md:rounded-2xl rounded-xl bg-[#000230]" />
+                <div>
+                  <p className="font-semibold leading-8 text-white text-2xl">
+                    Real Time tracking
+                  </p>
+                </div>
+                <div className="w-[92%]">
+                  <span className="text-white/70 text-base font-normal leading-6">
+                    Track your shipment with updates at every step of the way.
+                    We are always striving to keep you in the know of how your
+                    shipment is moving and where it has gotten to. Receiving
+                    instant update on the changes in places and prices across
+                    the shipment time through our notificaton channels.
+                  </span>
+                </div>
+              </div>
+              <div className="gap-6 flex md:flex-row flex-col flex-1">
+                <div className="p-5 flex-1 backdrop-blur-md rounded-[20px] bg-[#498df0]/10 border border-[#498df0]/30 shadow-2xl shadow-[#498df0]/20 overflow-hidden flex flex-col gap-6">
+                  <div className="md:w-16 md:h-16 w-10 h-10 md:rounded-2xl rounded-xl bg-[#000230]" />
+                  <div>
+                    <p className="font-semibold leading-8 text-white text-2xl">
+                      Global Coverage
+                    </p>
+                  </div>
+                  <div className="w-[92%]">
+                    <span className="text-white/70 text-base font-normal leading-5">
+                      Our delivery channel spans across differnt country in
+                      different countries. With this networks we are able to
+                      provide you with a smooth and seamless experience while
+                      dealing with us
+                    </span>
+                  </div>
+                </div>
+                <div className="p-5 flex-1 backdrop-blur-md rounded-[20px] bg-[#498df0]/10 border border-[#498df0]/30 shadow-2xl shadow-[#498df0]/20 overflow-hidden flex flex-col gap-6">
+                  <div className="md:w-16 md:h-16 w-10 h-10 md:rounded-2xl rounded-xl bg-[#000230]" />
+                  <div>
+                    <p className="font-semibold leading-8 text-white text-2xl">
+                      Secure & Reliable
+                    </p>
+                  </div>
+                  <div className="w-[92%]">
+                    <span className="text-white/70 text-base font-normal leading-5">
+                      We prioritize your product's safety with top-notch ecurity
+                      protocols and trusted transport partners for a weary free
+                      experience
+                    </span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div className="md:w-[400px] md:p-10 p-4 backdrop-blur-md rounded-[20px] bg-[#498df0]/10 border border-[#498df0]/30 shadow-2xl shadow-[#498df0]/20 overflow-hidden flex flex-col gap-6 relative">
+              <div className="md:w-16 md:h-16 w-10 h-10 md:rounded-2xl rounded-xl bg-[#000230]" />
+              <div>
+                <p className="font-semibold leading-8 text-white text-2xl">
+                  Fast Delivery
+                </p>
+              </div>
+              <div>
+                <span className="text-white/70 text-base font-normal leading-5">
+                  Our express logistics solutions ensures your goods arrive
+                  quickly, without compromising on safety or quality of service.
+                </span>
+              </div>
+              <div>
+                <span className="text-white/70 text-base font-normal leading-5">
+                  Weather its domestic or international, we prioritize your time
+                  sensitive shipmment with high-speed coordination.
+                </span>
+              </div>
+              <div>
+                <span className="text-white/70 text-base font-normal leading-5">
+                  With flexible cheduling and 24/7 support we shine and bring
+                  you the best.
+                </span>
+              </div>
+              <div className="absolute hidden md:block bottom-10">
+                <button className="w-full bg-[#498df0] text-white px-10 py-3 rounded-full font-normal hover:bg-gray-800">
+                  Explore a Service
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div className="">
+          <button className="w-full md:hidden bg-[#498df0] text-white px-10 py-3 rounded-full font-normal hover:bg-gray-800">
+            Explore a Service
+          </button>
+        </div>
+      </section>
+      <Divider />
+      <Divider /> 
+      <section className="w-full overflow-hidden gap-20 flex flex-col md:flex-row relative rounded-[40px] md:px-14 md:pt-5 md:pb-16 pb-8 px-1 pt-6">
+        <div className="flex w-[25%]">
+          <div className="text-white flex-col flex gap-5 font-bold md:text-5xl text-2xl md:leading-[60px]">
+            <div className="text-sm mb-4 text-[#498df0] uppercase">
+            LOGO
+            </div>
+            <div className="text-sm mb-4">
+              <p className="font-medium text-2xl">Email</p>
+              <p className="font-normal text-base">
+                tolulopebamisile@gmail.com
+              </p>
+            </div>
+            <div className="text-sm mb-4 ">
+              <p className="font-medium text-2xl">Location</p>
+              <p className="font-normal text-base">
+                4281, lekki ogombo, street lagos, nigeria
+              </p>
+            </div>
+          </div>
+        </div>
+        <div className="w-full flex md:flex-row flex-col gap-6 justify-between">
+          <div className="flex-1 gap-10 flex flex-col">
+            <div className="text-xl mb-1 text-white font-semibold uppercase">
+              Contact Us
+            </div>
+            <div className="gap-6 flex md:flex-row flex-col">
+              <div className="p-5 flex-1 backdrop-blur-md rounded-[10px] bg-[#498df0]/10 border border-[#498df0]/30 shadow-2xl shadow-[#498df0]/20 overflow-hidden flex flex-col gap-6">
+                <div>
+                  <p className="font-mediumm leading-3 text-white text-base">
+                    Global Coverage
+                  </p>
+                </div>
+              </div>
+              <div className="p-5 flex-1 backdrop-blur-md rounded-[10px] bg-[#498df0]/10 border border-[#498df0]/30 shadow-2xl shadow-[#498df0]/20 overflow-hidden flex flex-col gap-6">
+                <div>
+                  <p className="font-mediumm leading-3 text-white text-base">
+                    Secure & Reliable
+                  </p>
+                </div>
+              </div>
+            </div>
+            <div className="p-5 flex-1 backdrop-blur-md rounded-[10px] bg-[#498df0]/10 border border-[#498df0]/30 shadow-2xl shadow-[#498df0]/20 overflow-hidden flex flex-col gap-6">
+              <div className="h-[120px]">
+                <p className="font-mediumm leading-3 text-white text-base">
+                  Real Time tracking
+                </p>
+              </div>
+            </div>
+            <div className="flex md:justify-end w-full">
+              <div className="">
+                <button className="w-full bg-[#498df0] text-white px-24 py-3 rounded-xl font-normal hover:bg-gray-800">
+                  Contact us
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
   );
 }
+
+const ServiceCard = ({ image, text }: { image: string; text: string }) => (
+  <div className="relative h-[30vh] hover:h-[50vh] md:h-[40vh]  overflow-hidden rounded-[20px]">
+    <Image
+      src={image}
+      alt="Decorative Top Left"
+      fill
+      className="object-cover z-0"
+    />
+    <div className="absolute bottom-0 left-0 right-0 w-full rounded-[20px] overflow-hidden">
+      <div className="backdrop-blur-md rounded-[20px] bg-[#498df0]/10 border border-[#498df0]/30 shadow-2xl shadow-[#498df0]/20 overflow-hidden">
+        <div className="h-1 bg-[#498df0] opacity-60" />
+
+        <div className="md:px-6 px-3 md:py-4 py-1 flex gap-3">
+          <div className="w-5 h-7 bg-[#498df0]" />
+          <p className="text-black text-left text-sm md:text-xl font-semibold">
+            {text}
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+);
