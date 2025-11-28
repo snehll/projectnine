@@ -1,4 +1,5 @@
 import Image from "next/image";
+import Link from "next/link";
 const Divider = () => <div className="h-16" />;
 
 const options = [
@@ -251,26 +252,43 @@ export default function Home() {
               Contact Us
             </div>
             <div className="gap-6 flex md:flex-row flex-col">
-              <div className="p-5 flex-1 backdrop-blur-md rounded-[10px] bg-[#498df0]/10 border border-[#498df0]/30 shadow-2xl shadow-[#498df0]/20 overflow-hidden flex flex-col gap-6">
-                <div>
-                  <p className="font-mediumm leading-3 text-white text-base">
-                    Global Coverage
-                  </p>
-                </div>
-              </div>
-              <div className="p-5 flex-1 backdrop-blur-md rounded-[10px] bg-[#498df0]/10 border border-[#498df0]/30 shadow-2xl shadow-[#498df0]/20 overflow-hidden flex flex-col gap-6">
-                <div>
-                  <p className="font-mediumm leading-3 text-white text-base">
-                    Secure & Reliable
-                  </p>
-                </div>
-              </div>
+              <input
+                className="p-5 flex-1 backdrop-blur-md rounded-[10px] bg-[#498df0]/10 border border-[#498df0]/30 shadow-2xl shadow-[#498df0]/20 overflow-hidden flex flex-col gap-6 text-white"
+                placeholder="Full name"
+                type="text"
+                name="fades"
+                id="fades"
+              />
+              <input
+                className="p-5 flex-1 backdrop-blur-md rounded-[10px] bg-[#498df0]/10 border border-[#498df0]/30 shadow-2xl shadow-[#498df0]/20 overflow-hidden flex flex-col gap-6 text-white"
+                placeholder="Services"
+                type="text"
+                name="fadess"
+                id="fadess"
+              />
             </div>
-            <div className="p-5 flex-1 backdrop-blur-md rounded-[10px] bg-[#498df0]/10 border border-[#498df0]/30 shadow-2xl shadow-[#498df0]/20 overflow-hidden flex flex-col gap-6">
-              <div className="h-[120px]">
-                <p className="font-mediumm leading-3 text-white text-base">
-                  Real Time tracking
-                </p>
+
+            <div className="h-[300px] flex-1 w-full">
+              <input
+                height={120}
+                className="p-5 w-full backdrop-blur-md h-[300px] rounded-[10px] bg-[#498df0]/10 border border-[#498df0]/30 shadow-2xl shadow-[#498df0]/20 overflow-hidden flex gap-6 text-white justify-end flex-col"
+                placeholder="Message"
+                type="text"
+                name="fade"
+                id="fade"
+              />
+            </div>
+            <div className="flex items-center gap-3">
+              <div className="border border-[#498df0] w-5 h-5 rounded-md"/>
+              <div className="text-white text-base">
+                I have agreed to the{" "}
+                <Link href={"/terms&condition"} className="text-[#498df0]">
+                  Terms
+                </Link>{" "}
+                and{" "}
+                <Link href={"/privacy-policy"} className="text-[#498df0]">
+                  Condition
+                </Link>
               </div>
             </div>
             <div className="flex md:justify-end w-full">
