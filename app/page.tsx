@@ -226,13 +226,11 @@ export default function Home() {
         </div>
       </section>
       <Divider />
-      <Divider /> 
+      <Divider />
       <section className="w-full overflow-hidden gap-20 flex flex-col md:flex-row relative rounded-[40px] md:px-14 md:pt-5 md:pb-16 pb-8 px-1 pt-6">
         <div className="flex w-[25%]">
           <div className="text-white flex-col flex gap-5 font-bold md:text-5xl text-2xl md:leading-[60px]">
-            <div className="text-sm mb-4 text-[#498df0] uppercase">
-            LOGO
-            </div>
+            <div className="text-sm mb-4 text-[#498df0] uppercase">LOGO</div>
             <div className="text-sm mb-4">
               <p className="font-medium text-2xl">Email</p>
               <p className="font-normal text-base">
@@ -283,6 +281,15 @@ export default function Home() {
               </div>
             </div>
           </div>
+        </div>
+      </section>
+      <Divider />
+      <Divider />
+      <section className="w-full justify-center items-center py-16">
+        <div>
+          <span className="text-base text-white font-normal">
+            © {new Date().getFullYear()} My Company. All rights reserved.
+          </span>
         </div>
       </section>
     </main>
